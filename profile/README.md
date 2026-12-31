@@ -11,6 +11,6 @@
 
 ---
 
-AI Solutions builds real AI products, sold through the storefront at [ai-solutions.store](https://ai-solutions.store). The code now lives in [Trollz1004/ANTIGRAVITY](https://github.com/Trollz1004/ANTIGRAVITY), under `domains/ai-solutions.store` and `mission-control/crosslisting-os`.
+AI Solutions was the storefront for our AI products. That store has closed. The code lives in [Trollz1004/ANTIGRAVITY](https://github.com/Trollz1004/ANTIGRAVITY), and current work is at [dream-online.net](https://dream-online.net).
 
 The organization's own repositories were folded into ANTIGRAVITY on 2026-09-17 and are kept archived and public as history.
